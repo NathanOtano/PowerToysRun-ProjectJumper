@@ -1,0 +1,51 @@
+{
+  "tool": "PowerToysRun-ProjectJumper",
+  "mode": "source-public",
+  "public_target": {
+    "repo": "NathanOtano/PowerToysRun-ProjectJumper",
+    "visibility": "public",
+    "tag": "v0.2.0"
+  },
+  "export": {
+    "method": "allowlist",
+    "excluded_classes": [
+      "private history",
+      "local settings",
+      "recent query history",
+      "runtime state",
+      "build folders",
+      "debug symbols"
+    ]
+  },
+  "checks": [
+    {
+      "name": "source-build",
+      "status": "pass",
+      "evidence": "dotnet build PowerToysRun-ProjectJumper.slnx -c Release"
+    },
+    {
+      "name": "subst-smoke",
+      "status": "pass",
+      "evidence": "dotnet run --project tools/ProjectJumperSmoke -- --map-smoke"
+    },
+    {
+      "name": "public-release-safety",
+      "status": "pass",
+      "evidence": "PUBLIC_RELEASE_SAFETY_REPORT.json"
+    },
+    {
+      "name": "sensitive-keyword-review",
+      "status": "accepted_warning",
+      "evidence": "README uses 'session' to describe Windows subst lifetime, not a credential/session secret."
+    }
+  ],
+  "assets": [
+    {
+      "name": "PowerToysRun-ProjectJumper-0.2.0.zip",
+      "sha256_file": "dist/SHA256SUMS.txt"
+    }
+  ],
+  "approved_by": "Nathan",
+  "approved_at": "2026-05-25"
+}
+

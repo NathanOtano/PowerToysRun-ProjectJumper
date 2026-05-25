@@ -1,0 +1,36 @@
+{
+  "status": "pass",
+  "started_at": "2026-05-25T18:15:02.9204734+02:00",
+  "completed_at": "2026-05-25T18:15:06.6780445+02:00",
+  "scope": {
+    "owner": "NathanOtano",
+    "repos": [],
+    "local_paths": [
+      "."
+    ],
+    "local_assets": [
+      ".\\dist\\PowerToysRun-ProjectJumper-0.2.0.zip"
+    ],
+    "tag": "",
+    "include_source_archives": false
+  },
+  "summary": {
+    "public_repo_count": 0,
+    "public_releases_seen": 0,
+    "local_findings": 1,
+    "release_findings": 0,
+    "failures": 0,
+    "warnings": 1
+  },
+  "public_repos": [],
+  "local_findings": [
+    {
+      "surface": "local-staging",
+      "target": ".",
+      "rule": "sensitive-keyword-review",
+      "severity": "warn",
+      "match": ".\\README.md:63:session"
+    }
+  ],
+  "releases": []
+}

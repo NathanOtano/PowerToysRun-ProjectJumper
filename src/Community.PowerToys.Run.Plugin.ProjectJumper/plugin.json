@@ -1,0 +1,14 @@
+{
+  "ID": "BA3AC0B8112F4FFFA45B20FA8BD3F6D4",
+  "ActionKeyword": "pr",
+  "Disabled": false,
+  "IsGlobal": false,
+  "Name": "Project Jumper",
+  "Author": "NathanOtano",
+  "Version": "0.2.0",
+  "Language": "csharp",
+  "ExecuteFileName": "Community.PowerToys.Run.Plugin.ProjectJumper.dll",
+  "IcoPathDark": "Images\\ProjectJumper.dark.png",
+  "IcoPathLight": "Images\\ProjectJumper.light.png"
+}
+
